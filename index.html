@@ -195,6 +195,7 @@
       <button class="nav-btn" onclick="showSec('loops', this)">5 Core Loops</button>
       <button class="nav-btn" onclick="showSec('retention', this)">Retention Tricks</button>
       <button class="nav-btn" onclick="showSec('monetization', this)">Robux Playbook</button>
+      <button class="nav-btn" onclick="showSec('gamemaker', this)">Game-Maker Guide</button>
       <button class="nav-btn" onclick="showSec('blueprint', this)">Success Blueprint</button>
     </div>
   </header>
@@ -395,6 +396,102 @@
         <strong>Power Creep / Nightmare Modes:</strong> New harder modes make older units struggle, refreshing demand for new banners &amp; trait rerolls.<br/>
         <strong>Regional Pricing &amp; A/B Price Testing:</strong> Top games use Roblox Price Optimization to automatically find the exact Robux price point that maximizes total revenue per region.
       </p>
+    </div>
+  </div>
+
+  <!-- GAME-MAKER GUIDE -->
+  <div id="sec-gamemaker" class="section">
+    <div class="loop-card">
+      <h3>Go / No-Go Decision Matrix: Should You Build a TD Game Right Now?</h3>
+      <p style="color:var(--muted);font-size:13px;margin:6px 0 12px;">
+        <strong>Verdict:</strong> <span style="color:var(--danger);font-weight:600;">NO-GO</span> on a generic Anime Gacha clone (brutal art/VFX arms race). <span class="good" style="font-weight:600;">STRONG GO</span> on a differentiated, mobile-first or mechanically hybrid TD.
+      </p>
+      <div class="table-wrap">
+        <table style="min-width:680px;">
+          <thead>
+            <tr>
+              <th>Concept</th>
+              <th>Dev Time / Team</th>
+              <th>Risk</th>
+              <th>Revenue</th>
+              <th>Verdict</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Squad / Lane Strategy Hybrid</strong><div style="font-size:11px;color:var(--muted);">Command An Army / Battle Bricks style</div></td>
+              <td>2–4 mo &middot; 2–4 devs</td>
+              <td><span class="badge" style="color:var(--accent-2);">Low–Med</span></td>
+              <td>Med–High</td>
+              <td><strong class="good">STRONG GO</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Fast 10-Min Mobile Co-op TD</strong><div style="font-size:11px;color:var(--muted);">10-wave runs, tap-to-place, rogue-lite perks</div></td>
+              <td>2–3 mo &middot; 2–3 devs</td>
+              <td><span class="badge" style="color:var(--warn);">Medium</span></td>
+              <td>Med–High</td>
+              <td><strong class="good">GO</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Stylized Non-Anime Gacha TD</strong><div style="font-size:11px;color:var(--muted);">Original IP + banners + trait rerolls</div></td>
+              <td>3–5 mo &middot; 4–6 devs</td>
+              <td><span class="badge" style="color:var(--danger);">High</span></td>
+              <td>Very High</td>
+              <td><strong class="warn">CONDITIONAL</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h2>Exact Robux Pricing Ladder (2026)</h2>
+        <ul style="padding-left:18px;color:var(--muted);font-size:12.5px;display:flex;flex-direction:column;gap:5px;">
+          <li><strong style="color:var(--text);">49 R$</strong> &mdash; Wave Revive (offered on Wave 15+ wipe)</li>
+          <li><strong style="color:var(--text);">99 R$</strong> &mdash; Starter Pack (1&times; Legendary + 1K Gems + 5 Rerolls)</li>
+          <li><strong style="color:var(--text);">149 R$</strong> &mdash; Extra Unit Storage (+50) / Smart Auto-Skip</li>
+          <li><strong style="color:var(--text);">299 R$</strong> &mdash; VIP (-20% Summon, 2&times; AFK Gems) &middot; 3&times; Speed (make 2&times; free)</li>
+          <li><strong style="color:var(--text);">399 R$</strong> &mdash; Extra Loadout Slot (5&rarr;6, also earnable at Lv.50)</li>
+          <li><strong style="color:var(--text);">499 R$</strong> &mdash; 30-Day Login Pass (drives D30 retention)</li>
+          <li><strong style="color:var(--text);">799 R$</strong> &mdash; Seasonal Premium Battle Pass (50 tiers)</li>
+          <li><strong style="color:var(--text);">99–4,999 R$</strong> &mdash; Trait Reroll Packs (5 / 25 / 100 / 375 rolls)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Gacha, Pity &amp; Trait Math</h2>
+        <ul style="padding-left:18px;color:var(--muted);font-size:12.5px;display:flex;flex-direction:column;gap:5px;">
+          <li><strong style="color:var(--text);">Pull Cost:</strong> 50 Gems / pull (500 per 10-pull; VIP 400)</li>
+          <li><strong style="color:var(--text);">F2P Income:</strong> ~2,000–2,500 Gems/day (4–5 ten-pulls/day)</li>
+          <li><strong style="color:var(--text);">Rates &amp; Pity:</strong> Epic 20% (10) &middot; Legendary 4.4% (50) &middot; Mythic 0.5% (400) &middot; Secret 0.1% (2,000)</li>
+          <li><strong style="color:var(--text);">Trait Rerolls (Whale Engine):</strong> Mythic 1.4% (pity 300) &middot; Godly/Monarch 0.1% (pity 1,000–1,500)</li>
+          <li><strong style="color:var(--text);">5-Unit Role Triangle:</strong> Farm/Eco + Early DPS + AoE/Slow + Boss DPS + Support Buff</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h2>Top 6 Reasons New TD Games Fail (Fixes)</h2>
+        <ol style="padding-left:18px;color:var(--muted);font-size:12.5px;display:flex;flex-direction:column;gap:5px;">
+          <li><strong style="color:var(--text);">Humanoid Mob Lag:</strong> Zero Humanoids; server stores data only, client interpolates CFrames + pools models.</li>
+          <li><strong style="color:var(--text);">45-Min Mobile Fatigue:</strong> Cap story runs at 10–15 waves (6–10 min); checkpoints every 5 waves in Endless.</li>
+          <li><strong style="color:var(--text);">Lobby FUE Drop-Off:</strong> Drop new players straight into a 3-min Wave 1–5 tutorial, not a cluttered hub.</li>
+          <li><strong style="color:var(--text);">Bad Phone Placement:</strong> Two-step tap-to-place with ring offset above thumb + large Confirm (&ge;48px).</li>
+          <li><strong style="color:var(--text);">Weak 60-Second Hook:</strong> Front-load hit-SFX, damage numbers, AoE VFX, and a Wave 5 mini-boss.</li>
+          <li><strong style="color:var(--text);">Content Treadmill Burnout:</strong> Build modular, data-driven units/traits so 2–3 devs ship weekly updates.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h2>Viral Launch &amp; Marketing Playbook</h2>
+        <ul style="padding-left:18px;color:var(--muted);font-size:12.5px;display:flex;flex-direction:column;gap:5px;">
+          <li><strong style="color:var(--text);">TikTok / Shorts Blast:</strong> 3–5 clips/day for 2–3 weeks pre-launch (0.1% pulls, 1 HP clutches, unique mechanic hooks).</li>
+          <li><strong style="color:var(--text);">Discord Funnel:</strong> Tie joining to launch code + 2&times; Luck; run 3&times;/week sneak peeks &amp; update polls.</li>
+          <li><strong style="color:var(--text);">Mid-Tier Creators:</strong> Partner with 5–10 niche TD YouTubers (10K–150K subs) using custom creator codes.</li>
+          <li><strong style="color:var(--text);">Roblox Ads Rule:</strong> Never scale ad spend until 5-min &amp; D1 retention are proven on organic traffic.</li>
+          <li><strong style="color:var(--text);">7-Day Update Rule:</strong> Have Update 1 80% done before launch; drop Day 3 milestone code + Day 7 content update.</li>
+        </ul>
+      </div>
     </div>
   </div>
 
