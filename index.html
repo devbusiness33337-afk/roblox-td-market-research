@@ -190,9 +190,11 @@
     </div>
     <div class="nav">
       <button class="nav-btn active" onclick="showSec('overview', this)">Overview &amp; Charts</button>
-      <button class="nav-btn" onclick="showSec('database', this)">Full Game Database (466)</button>
-      <button class="nav-btn" onclick="showSec('loops', this)">5 Core Game Loops</button>
-      <button class="nav-btn" onclick="showSec('blueprint', this)">TD Success Blueprint</button>
+      <button class="nav-btn" onclick="showSec('database', this)">Game Database (466)</button>
+      <button class="nav-btn" onclick="showSec('loops', this)">5 Core Loops</button>
+      <button class="nav-btn" onclick="showSec('retention', this)">Retention Tricks</button>
+      <button class="nav-btn" onclick="showSec('monetization', this)">Robux Playbook</button>
+      <button class="nav-btn" onclick="showSec('blueprint', this)">Success Blueprint</button>
     </div>
   </header>
 
@@ -293,6 +295,72 @@
       <div class="loop-flow">Build Squad/Deck &rarr; Queue Attack/Defend or Lane Battle &rarr; Issue Formation/Deploy Orders &rarr; Capture Objectives &rarr; Earn Gems &amp; Unit Mastery</div>
       <p style="color:var(--muted);font-size:13px;"><strong>Examples:</strong> Command An Army (26K+ CCU), Conquer The World WW2, The Battle Bricks.<br/>
       <strong>Why it works:</strong> Active tactical agency feels fresher than passive path TD, with far fewer direct clones.</p>
+    </div>
+  </div>
+
+  <!-- RETENTION -->
+  <div id="sec-retention" class="section">
+    <div class="grid-2">
+      <div class="card">
+        <h2>1. AFK Time Chambers (CCU &amp; Sunk Cost)</h2>
+        <p style="color:var(--muted);font-size:13px;">Dedicated idle zones reward passive Gems/XP every few minutes. Keeps concurrent player counts artificially high (social proof on Discover) and creates a subtle habit: <em>&ldquo;leave it running in the background so I don't fall behind.&rdquo;</em></p>
+      </div>
+      <div class="card">
+        <h2>2. Hourly Rotating Banners (FOMO &amp; Urgency)</h2>
+        <p style="color:var(--muted);font-size:13px;">Summon shops rotate every 60 minutes. If a meta Mythic/Secret unit appears for 1 hour, players drop everything to log in, grind, or buy Gems before the timer hits zero.</p>
+      </div>
+      <div class="card">
+        <h2>3. Pity Counters (Endowment &amp; Near-Miss)</h2>
+        <p style="color:var(--muted);font-size:13px;">Variable-ratio gacha hooks players, while a visible pity bar (e.g., <em>&ldquo;Guaranteed Mythic in 50 pulls&rdquo;</em>) prevents rage-quitting and triggers Sunk Cost Fallacy: once at 35/50, quitting feels like throwing away 35 pulls.</p>
+      </div>
+      <div class="card">
+        <h2>4. Daily Streaks &amp; Quests (Loss Aversion)</h2>
+        <p style="color:var(--muted);font-size:13px;">7-day / 30-day streak calendars punish missing a day. Players open Roblox just to claim their daily reward, lowering friction so they end up playing a full 20–40 minute match.</p>
+      </div>
+      <div class="card">
+        <h2>5. Trading Plaza (Social Status &amp; Economy)</h2>
+        <p style="color:var(--muted);font-size:13px;">Turns a PvE game into an open-air marketplace. Players flex glowing/shiny limited units in hubs (social comparison) and spend hours flipping units even after beating every map.</p>
+      </div>
+      <div class="card">
+        <h2>6. LiveOps, Codes &amp; Co-op Pressure</h2>
+        <p style="color:var(--muted);font-size:13px;">Weekly/bi-weekly mini-updates, weekend 2x events, Discord/YouTube promo codes, and 4-player co-op lobbies where friends pull each other back in for Raids &amp; Hardcore runs.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MONETIZATION -->
+  <div id="sec-monetization" class="section">
+    <div class="loop-card">
+      <h3>Tier 1: Entry &amp; Impulse Hooks (First Conversion) <span class="badge">High Conversion %</span></h3>
+      <p style="color:var(--muted);font-size:13px;margin-top:6px;">
+        <strong>Starter Packs (49–199 R$):</strong> High-value one-time bundle (1 Epic unit + Gems + 2x Boost) shown after Wave 5 win.<br/>
+        <strong>Mid-Match Revives (25–99 R$):</strong> Triggered when a player dies on Wave 39/40 of a 30-minute run — emotional loss aversion drives massive impulse spend.
+      </p>
+    </div>
+    <div class="loop-card">
+      <h3>Tier 2: Permanent QoL Gamepasses (Mid-Spenders) <span class="badge">Core Revenue Base</span></h3>
+      <p style="color:var(--muted);font-size:13px;margin-top:6px;">
+        <strong>2x / 3x Game Speed &amp; Auto-Skip:</strong> Saves time during repetitive farming — highest-converting TD gamepasses.<br/>
+        <strong>VIP Pass:</strong> +20% Gems/Gold, chat tag, AFK chamber bonus, daily crate.<br/>
+        <strong>Extra Loadout / Placement Slots:</strong> Bringing 6 towers instead of 5 directly expands strategy and meta power.<br/>
+        <strong>Auto-Sell / Shiny Hunter / Luck Boosts:</strong> Permanent progression multipliers for grinders.
+      </p>
+    </div>
+    <div class="loop-card">
+      <h3>Tier 3: Infinite Consumable Sinks (Whale Engine — Highest ARPPU) <span class="badge">Uncapped Ceiling</span></h3>
+      <p style="color:var(--muted);font-size:13px;margin-top:6px;">
+        <strong>Trait / Stat Reroll Crystals:</strong> The #1 revenue driver in modern TD. Rolling a 0.1% &ldquo;Godly/Monarch&rdquo; passive trait burns hundreds of tokens per unit.<br/>
+        <strong>Gacha Gem Bundles (x10 Summons):</strong> Paired with hourly FOMO banners and limited-time Secret units.<br/>
+        <strong>Battle Pass + Tier Skips:</strong> Free track hooks F2P players; Premium track + &ldquo;Buy 10 Tiers&rdquo; converts impatient players.<br/>
+        <strong>Exclusive Limited Crates &amp; Private Servers:</strong> Tradeable limited units appreciate in value, encouraging whales to buy multiples to flip.
+      </p>
+    </div>
+    <div class="loop-card">
+      <h3>Tier 4: Meta-Shift &amp; Pricing Optimization</h3>
+      <p style="color:var(--muted);font-size:13px;margin-top:6px;">
+        <strong>Power Creep / Nightmare Modes:</strong> New harder modes make older units struggle, refreshing demand for new banners &amp; trait rerolls.<br/>
+        <strong>Regional Pricing &amp; A/B Price Testing:</strong> Top games use Roblox Price Optimization to automatically find the exact Robux price point that maximizes total revenue per region.
+      </p>
     </div>
   </div>
 

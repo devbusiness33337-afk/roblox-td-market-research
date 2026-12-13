@@ -88,3 +88,25 @@ Across the tracked TD & Strategy catalog, successful games cluster into **8 dist
 - **Original / Stylized Non-Anime Gacha TD (e.g., Fantasy, Sci-Fi, Retro, or Cozy/Garden):** Combines Anime TD's proven 5.17+ monetization loop (banners + traits + evolutions + AFK chamber) with zero copyright risk and a fresh art style that stands out on the Discover page.
 - **Hybrid Squad/Lane Strategy (*Command An Army* / *The Battle Bricks* style):** Huge breakout momentum (26K+ CCU on *Command An Army*) with far fewer competitors than traditional path-based TD.
 - **Co-op Tactical TD with Modern QoL:** Bridging *TDS/TDX*'s satisfying co-op loadout depth with modern fast-match pacing (10–15 min runs instead of 45 min) for mobile players.
+
+---
+
+## 6. Retention Tricks & Behavioral Psychology Playbook
+
+Top Roblox TD games engineer retention across 6 interlocking psychological systems:
+
+1. **AFK Time Chambers (CCU Inflation & Sunk Cost):** Passive Gem/XP zones keep CCU high for Discover social proof and train players to leave the game open in the background.
+2. **Hourly Rotating Banners (FOMO & Urgency):** 60-minute summon rotations create recurring check-in spikes every hour.
+3. **Pity Counters (Endowment & Sunk Cost):** A visible pity bar (*"Guaranteed Mythic in 50 pulls"*) prevents rage-quitting and locks players into finishing their pull cycle.
+4. **Daily Login Streaks & Quests (Loss Aversion):** 7-day/30-day streak calendars punish missing a day, turning play into a daily habit.
+5. **Trading Plazas (Social Status & Secondary Economy):** Turns PvE into a marketplace where flexing glowing/limited units drives envy, status-chasing, and hours of trading even after beating all maps.
+6. **LiveOps, Codes & Co-op Pressure:** Weekly/bi-weekly updates, weekend 2x events, Discord/YouTube promo codes, and 4-player co-op Raids where friends pull each other back in.
+
+---
+
+## 7. The 4-Tier Robux Monetization Stack (Why TD Hits 5.17 Efficiency)
+
+- **Tier 1 — Entry & Impulse Hooks:** High-value **Starter Packs (49–199 R$)** after Wave 5, plus **Mid-Match Revives (25–99 R$)** when dying on Wave 39/40 of a 30-minute run.
+- **Tier 2 — Permanent QoL Gamepasses:** **2x/3x Speed**, **Auto-Skip**, **VIP (+20% Gems/AFK bonus)**, **Extra Tower Loadout Slots (5→6)**, and **Luck/Shiny Hunter** passes.
+- **Tier 3 — Infinite Consumable Sinks (Whale Engine):** **Trait / Stat Reroll Crystals** (the #1 ARPPU driver — chasing 0.1% Godly traits), **Gem Bundles for x10 Summons**, **Battle Pass + Tier Skips**, and **Tradeable Limited Crates**.
+- **Tier 4 — Meta-Shifts & Price Optimization:** New Nightmare/Raid modes create demand for new banner units, while Roblox's **Regional Pricing & Price Optimization** maximize conversion across global regions.
